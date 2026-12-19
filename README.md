@@ -13,12 +13,7 @@
 
 ## 👨‍💻 About me
 
-French **GTA V & FiveM developer**, 26 years old. I design **clean, optimized and well-documented** bases and resources to help the community and server owners ship faster.
-
-- 🚀 Creator of **Lite FA** and **Echo FA**
-- 🛡️ Working on **Aydin Anticheat** at Aydin Development
-- ⚡ Focused on performance, readable code and good documentation
-- 🤝 Open to collaborations and feedback
+French **GTA V & FiveM developer**, 17 years old. I design **clean, optimized and well-documented** bases and resources to help the community and server owners ship faster.
 
 ---
 
